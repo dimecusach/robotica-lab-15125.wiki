@@ -2,7 +2,7 @@
 							
 ## E251 Explicación y demostración de software y hardware
      Primera experiencia de acercamiento
-							
+     
 ## E252 Configuración y primer uso de software y hardware Arduino
     Introducción a la placa de desarrollo Arduino, uso de software y hardware.					
 		
